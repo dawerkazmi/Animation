@@ -22,12 +22,12 @@
     25% {
         background-color: yellow;
         top: 0px;
-        left: 1px;
+        left: 1200px;
     }
     50% {
         background-color: blue;
         top: 700px;
-        left: 1560px;
+        left: 1200px;
     }
     75% {
         background-color: green;
